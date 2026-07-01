@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.env
+*.db
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# ML Artifacts (regenerated via training)
+backend/ml/data/
+backend/ml/model/*.joblib
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.env
+*.log
+.cache/
+
+# Misc
+*.bak
+*.tmp
